@@ -1,6 +1,7 @@
 # Sabel Frozen Foods API
 
 ASP.NET Core 10 Web API for the Sabel Frozen Foods React storefront. It uses EF Core with PostgreSQL and ASP.NET Core Identity API bearer tokens for customer accounts.
+This repository contains the backend API for the frozen food business.
 
 ## Run locally
 
